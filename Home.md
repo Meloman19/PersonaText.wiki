@@ -19,3 +19,12 @@ On left side - source text and names. It's not changing. On right side - your te
 ## How save?
 Click "Save as.." for save to new PM1/BF.
 Important: Run as administrator or work with files from non-system disk.
+## Background image.
+Place your PNG to "background" folder. Create xml (copy Persona4Dialog.xml) with same name.
+1. textStartX - in pixel, start text from left.
+2. textStartY - from up.
+3. nameStartX - name from left.
+4. nameStartY - name from up.
+5. glyphScale - Hm... it's a glyph scale. For example, glyph's height = 32 pixels, but you want larger.
+6. ColorText - Hex color for Text
+7. ColorName - Hex color for Name
